@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Kreal-exe/JunkCleanup/actions/workflows/build.yml"><img src="https://github.com/Kreal-exe/JunkCleanup/actions/workflows/build.yml/badge.svg" alt="Build"></a>
-  <a href="https://github.com/Kreal-exe/JunkCleanup/releases"><img src="https://img.shields.io/github/v/release/Kreal-exe/JunkCleanup?include_prereleases&label=release" alt="Release"></a>
+  <a href="https://github.com/kreal-dev/JunkCleanup/actions/workflows/build.yml"><img src="https://github.com/kreal-dev/JunkCleanup/actions/workflows/build.yml/badge.svg" alt="Build"></a>
+  <a href="https://github.com/kreal-dev/JunkCleanup/releases"><img src="https://img.shields.io/github/v/release/kreal-dev/JunkCleanup?include_prereleases&label=release" alt="Release"></a>
   <img src="https://img.shields.io/badge/.NET-10-512BD4" alt=".NET 10">
   <img src="https://img.shields.io/badge/WPF-native-0078D4" alt="WPF">
   <img src="https://img.shields.io/badge/macOS-Objective--C%20%2F%20AppKit-000000?logo=apple" alt="macOS">
@@ -180,7 +180,7 @@ the AppImage. The screenshots above come from that VM. x86-64 is built and teste
 
 ## Download
 
-Grab the latest build from the [Releases](https://github.com/Kreal-exe/JunkCleanup/releases) page:
+Grab the latest build from the [Releases](https://github.com/kreal-dev/JunkCleanup/releases) page:
 
 - `JunkCleanup-Windows-v<version>.exe` — Windows, one file, no .NET needed.
 - `JunkCleanup-macOS-v<version>.dmg` — universal (Apple Silicon and Intel), macOS 12 or later.
