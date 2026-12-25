@@ -11,11 +11,11 @@
     <ApplicationIcon>Assets\app.ico</ApplicationIcon>
     <AssemblyName>JunkCleanup</AssemblyName>
     <RootNamespace>JunkCleanup</RootNamespace>
-    <Version>1.0.1</Version>
-    <Authors>Kreal-exe</Authors>
+    <Version>1.0.2</Version>
+    <Authors>kreal-dev</Authors>
     <Product>JunkCleanup</Product>
     <Description>A fast, beautiful cache and junk cleaner for Windows.</Description>
-    <Copyright>Copyright © 2026 Kreal-exe</Copyright>
+    <Copyright>Copyright © 2026 kreal-dev</Copyright>
     <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
     <NoWarn>$(NoWarn);SYSLIB1054;CA1416</NoWarn>

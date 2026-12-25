@@ -363,7 +363,7 @@ How the two map onto each other:
 | WPF styles and storyboards | `CCControls` / `CCMotion` on Core Animation, same easing and timings | Avalonia styles, transitions and keyframe animations |
 | Mica backdrop | `NSVisualEffectView` vibrancy | the desktop's own window frame |
 | Segoe Fluent Icons | SF Symbols | Material Design icons |
-| Recycle Bin (`SHFileOperation`) | Trash (`NSFileManager trashItemAtURL`) | freedesktop Trash (rename + `.trashinfo`) |
+| Recycle Bin (`IFileOperation`; never deletes for good instead) | Trash (`NSFileManager trashItemAtURL`) | freedesktop Trash (rename + `.trashinfo`) |
 | Run as administrator | Full Disk Access | root-owned locations are insights with a command |
 | `TargetCatalog.cs` | `CCCatalog` in `CCCore.m` | `LinuxApp/Core/TargetCatalog.cs` (shared ids, so translations are shared) |
 

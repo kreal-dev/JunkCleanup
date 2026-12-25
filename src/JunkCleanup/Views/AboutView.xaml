@@ -32,14 +32,14 @@
                                MaxWidth="580" LineHeight="22" Margin="0,22,0,0" />
 
                     <WrapPanel HorizontalAlignment="Center" Margin="0,28,0,0">
-                        <Button Style="{StaticResource PrimaryButton}" Command="{Binding OpenUrlCommand}" CommandParameter="https://github.com/Kreal-exe/JunkCleanup" Margin="6">
+                        <Button Style="{StaticResource PrimaryButton}" Command="{Binding OpenUrlCommand}" CommandParameter="https://github.com/kreal-dev/JunkCleanup" Margin="6">
                             <StackPanel Orientation="Horizontal">
                                 <TextBlock Text="&#xE774;" Style="{StaticResource Glyph}" FontSize="14" Foreground="{DynamicResource Brush.TextOnAccent}" />
                                 <TextBlock Text="{loc:Str about.github}" Margin="10,0,0,0" VerticalAlignment="Center" />
                             </StackPanel>
                         </Button>
                         <Button Style="{StaticResource GhostButton}" Content="{loc:Str about.issues}" Command="{Binding OpenUrlCommand}"
-                                CommandParameter="https://github.com/Kreal-exe/JunkCleanup/issues" Margin="6" Padding="18,12" />
+                                CommandParameter="https://github.com/kreal-dev/JunkCleanup/issues" Margin="6" Padding="18,12" />
                         <Button Style="{StaticResource GhostButton}" Content="{loc:Str about.openSettingsFolder}" Command="{Binding OpenFolderCommand}"
                                 CommandParameter="{Binding SettingsFolder}" Margin="6" Padding="18,12" />
                     </WrapPanel>

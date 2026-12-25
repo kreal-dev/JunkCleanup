@@ -1470,11 +1470,11 @@ static void Stagger(NSArray<NSView *> *views, double step, double base) {
     CCButton *github = [CCButton buttonWithStyle:CCButtonPrimary title:nil symbol:@"chevron.left.forwardslash.chevron.right"];
     github.locKey = @"about.github";
     github.symbolSize = 14;
-    github.onClick = ^{ [NSWorkspace.sharedWorkspace openURL:[NSURL URLWithString:@"https://github.com/Kreal-exe/JunkCleanup"]]; };
+    github.onClick = ^{ [NSWorkspace.sharedWorkspace openURL:[NSURL URLWithString:@"https://github.com/kreal-dev/JunkCleanup"]]; };
     CCButton *issues = [CCButton buttonWithStyle:CCButtonGhost title:nil symbol:nil];
     issues.locKey = @"about.issues";
     issues.padding = NSEdgeInsetsMake(12, 18, 12, 18);
-    issues.onClick = ^{ [NSWorkspace.sharedWorkspace openURL:[NSURL URLWithString:@"https://github.com/Kreal-exe/JunkCleanup/issues"]]; };
+    issues.onClick = ^{ [NSWorkspace.sharedWorkspace openURL:[NSURL URLWithString:@"https://github.com/kreal-dev/JunkCleanup/issues"]]; };
     CCButton *folder = [CCButton buttonWithStyle:CCButtonGhost title:nil symbol:nil];
     folder.locKey = @"about.openSettingsFolder";
     folder.padding = NSEdgeInsetsMake(12, 18, 12, 18);

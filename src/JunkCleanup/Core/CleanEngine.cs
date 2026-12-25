@@ -146,7 +146,9 @@ public sealed class CleanEngine
                 return Finish(result, scan);
             }
 
-            var roots = scan.Roots;
+            // Checked again at the moment of deleting: a root that has since become a link into the user's own files
+            // (or into a system folder) is left alone, and its files count as not removed.
+            var roots = scan.Roots.Where(PathGuard.IsAllowedRoot).ToList();
             var safeFiles = new List<FileEntry>(scan.Files.Count);
             foreach (var file in scan.Files)
             {
@@ -296,7 +298,7 @@ public sealed class CleanEngine
     /// </summary>
     public TargetCleanResult? RemoveEntry(TargetScanResult scan, EntrySummary entry, CleanOptions options)
     {
-        if (!PathGuard.IsInside(entry.Path, scan.Roots)) return null;
+        if (!PathGuard.IsInside(entry.Path, scan.Roots.Where(PathGuard.IsAllowedRoot))) return null;
         var isDirectory = Directory.Exists(entry.Path);
         if (!isDirectory && !File.Exists(entry.Path)) return null;
         if (isDirectory && !IsPlainDirectory(entry.Path)) return null;

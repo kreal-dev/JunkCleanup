@@ -13,10 +13,10 @@
     <LangVersion>latest</LangVersion>
     <AssemblyName>JunkCleanup</AssemblyName>
     <RootNamespace>JunkCleanup</RootNamespace>
-    <Authors>Kreal-exe</Authors>
+    <Authors>kreal-dev</Authors>
     <Product>JunkCleanup</Product>
     <Description>A fast, beautiful cache and junk cleaner for Linux.</Description>
-    <Copyright>Copyright © 2026 Kreal-exe</Copyright>
+    <Copyright>Copyright © 2026 kreal-dev</Copyright>
     <AvaloniaUseCompiledBindingsByDefault>false</AvaloniaUseCompiledBindingsByDefault>
     <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
     <BuiltInComInteropSupport>false</BuiltInComInteropSupport>
